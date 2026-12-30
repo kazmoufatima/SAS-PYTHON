@@ -31,8 +31,10 @@ for n in range(1,10,4):
    print(n)
    # le code arrête a 8 because break
    #question4:
-   n=1
-while n<= 3:
-    n=n+1
-print("n à la sortie: ",n)
+while True:
+    mot=input("enter  un Mot: ")
+    if mot=="stop":
+       print("le mot est correct")
+    break
+    print("le mot est uncorrect")
 
