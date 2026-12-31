@@ -1,0 +1,2 @@
+def factorielle(n):
+    while
